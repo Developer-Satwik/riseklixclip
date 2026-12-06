@@ -1,0 +1,76 @@
+name: Notify IndexNow about live buyer guides
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'public/blog/*.html'
+      - 'src/editorial/researched/*.cjs'
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Verify new canonical guides and submit IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+          INDEXNOW_KEY: 15db8156e9725b898d38a4b6a748c0cd
+        run: |
+          python - <<'PY'
+          import json, os, re, subprocess, time, urllib.error, urllib.request
+          from pathlib import Path
+          from html.parser import HTMLParser
+
+          origin = 'https://clip.riseklix.com'
+          key = os.environ['INDEXNOW_KEY']
+          key_url = f'{origin}/{key}.txt'
+          before, after = os.environ['BEFORE'], os.environ['HEAD_SHA']
+          paths = subprocess.check_output(['git', 'diff', '--diff-filter=A', '--name-only', before, after], text=True).splitlines()
+          urls = [origin + '/' + p.removeprefix('public/') for p in paths if re.fullmatch(r'public/blog/[a-z0-9-]+[.]html', p)]
+          if not urls:
+              print('No new buyer guides to notify.')
+              raise SystemExit(0)
+
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.canonical = self.robots = ''
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == 'link' and a.get('rel') == 'canonical':
+                      self.canonical = a.get('href', '')
+                  if tag == 'meta' and a.get('name') == 'robots':
+                      self.robots = a.get('content', '')
+
+          def read(url):
+              with urllib.request.urlopen(urllib.request.Request(url, headers={'Cache-Control':'no-cache'}), timeout=16) as r:
+                  return r.read().decode(), r.geturl(), r.headers.get('X-Robots-Tag', '')
+
+          for attempt in range(18):
+              try:
+                  assert read(key_url)[0].strip() == key, 'IndexNow key not yet live'
+                  sitemap = read(origin + '/sitemap.xml')[0]
+                  for url in urls:
+                      body, final, tag = read(url)
+                      p = Page()
+                      p.feed(body)
+                      assert final == url == p.canonical and 'noindex' not in (p.robots + tag).lower(), url
+                      assert '<loc>' + url + '</loc>' in sitemap, 'Not yet in the served sitemap: ' + url
+                  break
+              except (OSError, AssertionError) as error:
+                  print(error, flush=True)
+                  time.sleep(10)
+          else:
+              raise SystemExit('Deploy not verified; no IndexNow request sent.')
+
+          payload = json.dumps({'host':'clip.riseklix.com','key':key,'keyLocation':key_url,'urlList':urls}).encode()
+          req = urllib.request.Request('https://api.indexnow.org/indexnow', data=payload, headers={'Content-Type':'application/json; charset=utf-8'}, method='POST')
+          with urllib.request.urlopen(req, timeout=20) as response:
+              print(f'IndexNow HTTP {response.status} for {len(urls)} new URLs', flush=True)
+              if response.status not in (200, 202):
+                  raise SystemExit('Unexpected IndexNow response.')
+          PY

@@ -124,6 +124,11 @@ const introductions = Object.fromEntries(copy.map(([slug,dek,answer])=>[slug,{de
 if(Object.keys(introductions).length !== copy.length) throw Error('Duplicate plain-language introduction');
 function applyPlainLanguage(articles) {
  for(const a of articles) {
+  // New reviewed research carries its final reader-facing introduction and dates.
+  if(a.researchedArticle && a.publishedDate && a.modifiedDate && a.description && a.dek && a.answer) {
+   a.languageEdited=true;
+   continue;
+  }
   if(!introductions[a.slug]) throw Error('Missing plain-language introduction: '+a.slug);
   a.contentReviewedDate=a.modifiedDate||'2026-10-07';
   Object.assign(a,introductions[a.slug],{description:introductions[a.slug].dek,modifiedDate:'2026-10-08',languageEdited:true});

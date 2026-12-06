@@ -190,7 +190,7 @@ for(const article of require('./editorial/researched/index.cjs')){
  if(articles.some(a=>a.slug===article.slug))throw Error('Duplicate new article URL: '+article.slug);
  articles.push(article);
 }
-for(const [slug,links] of [...Object.entries(require('./editorial/researched/backlinks.cjs')),...Object.entries(require('./editorial/researched/round-two/backlinks.cjs')),...Object.entries(require('./editorial/researched/round-three/backlinks.cjs'))]){
+for(const [slug,links] of [...Object.entries(require('./editorial/researched/backlinks.cjs')),...Object.entries(require('./editorial/researched/round-two/backlinks.cjs')),...Object.entries(require('./editorial/researched/round-three/backlinks.cjs')),...Object.entries(require('./editorial/researched/buyer-backlinks.cjs'))]){
  const article=articles.find(a=>a.slug===slug);
  if(!article)throw Error('Missing established article for research backlink: '+slug);
  const section=article.sections.at(-1);

@@ -112,6 +112,7 @@ platforms/youtube-reused-content-rules-indian-clippers.html
 guides/utm-tracking-clipping-campaigns-india.html
 guides/accessible-captions-short-form-clips-india.html
 blog/clipping-campaign-case-study-evidence-template.html
+blog/home-interiors-video-clips-showroom-enquiries-india.html
 compare/video-clipping-vs-video-editing-vs-ugc-india.html
 compare/instagram-reels-vs-youtube-shorts-clipping-india.html
 compare/creator-owned-vs-participant-accounts-clipping.html
