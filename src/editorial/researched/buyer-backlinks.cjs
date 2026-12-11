@@ -146,3 +146,67 @@ const dec10={
   ]
 };
 for(const [slug,links] of Object.entries(dec10)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
+
+const dec11={
+  "home-interiors-video-clips-showroom-enquiries-india": [
+    [
+      "concealed-renovation-work-proof-clip-india",
+      "scope the proof before concealed work is covered"
+    ]
+  ],
+  "before-after-clip-two-service-packages-reshoot-india": [
+    [
+      "bathroom-fixture-compatibility-demonstration-clips-india",
+      "review product evidence before filming a fixture upgrade"
+    ]
+  ],
+  "local-service-clip-campaign-missed-calls-capacity-india": [
+    [
+      "occupied-home-renovation-schedule-proof-clip-india",
+      "show which renovation phases affect the household"
+    ]
+  ],
+  "agency-client-clip-approval-pilot-india": [
+    [
+      "agency-subcontracted-clip-editing-channel-access-india",
+      "buy only the publisher access the agency needs"
+    ]
+  ],
+  "multilingual-clips-export-vs-project-file-handover-india": [
+    [
+      "native-language-claim-qa-for-clipping-campaign-india",
+      "budget claim review for every language version"
+    ]
+  ],
+  "sponsored-podcast-pilot-vs-season-india": [
+    [
+      "youtube-music-podcast-sponsorship-vs-shorts-india",
+      "price full-episode and Shorts placement separately"
+    ]
+  ],
+  "podcast-sponsor-clip-delivery-enquiry-report": [
+    [
+      "youtube-podcast-sponsor-auto-dub-claim-review-india",
+      "verify the sponsor claim before publishing another audio track"
+    ]
+  ],
+  "d2c-creator-account-audience-fit-test-india": [
+    [
+      "d2c-recurring-refill-vs-one-off-clip-india",
+      "show repeat-order terms before buying refill clips"
+    ]
+  ],
+  "d2c-product-clip-volume-stock-availability": [
+    [
+      "d2c-domestic-vs-export-clip-readiness-india",
+      "confirm the buyer can complete an export order"
+    ]
+  ],
+  "d2c-household-product-demo-vs-comparison-claim-india": [
+    [
+      "d2c-starter-kit-vs-multipack-clip-destination-india",
+      "match the starter kit shown to the offer at checkout"
+    ]
+  ]
+};
+for(const [slug,links] of Object.entries(dec11)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
