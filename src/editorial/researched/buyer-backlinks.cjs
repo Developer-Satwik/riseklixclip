@@ -88,3 +88,61 @@ const dec9={
   ]
 };
 for(const [slug,links] of Object.entries(dec9)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
+
+const dec10={
+  "home-interiors-video-clips-showroom-enquiries-india": [
+    [
+      "model-flat-clip-unit-variant-inclusions-india",
+      "check which homes match the filmed model flat before release"
+    ],
+    [
+      "interiors-showroom-accessible-visit-route-clips-india",
+      "verify the accessible route to the right showroom"
+    ]
+  ],
+  "agency-client-clip-approval-pilot-india": [
+    [
+      "licensed-soundtrack-vs-platform-native-music-clip-brief-india",
+      "budget for a soundtrack cleared for each placement"
+    ],
+    [
+      "multilingual-clips-export-vs-project-file-handover-india",
+      "decide whether editable project files are worth buying"
+    ]
+  ],
+  "sponsored-podcast-pilot-vs-season-india": [
+    [
+      "youtube-shorts-remix-source-deletion-sponsor-india",
+      "compare a platform remix with a separately cleared clip"
+    ]
+  ],
+  "event-speaker-clip-clearance-pilot-india": [
+    [
+      "conference-clip-turnaround-review-vs-publish-deadline-india",
+      "buy a review and release schedule for event highlights"
+    ]
+  ],
+  "d2c-ugc-independent-republishing-rights-india": [
+    [
+      "d2c-gifted-creator-feedback-vs-paid-distribution-india",
+      "budget gifted sampling separately from paid distribution"
+    ]
+  ],
+  "clipping-campaigns-d2c-brands-creator-content": [
+    [
+      "d2c-household-product-demo-vs-comparison-claim-india",
+      "check the evidence before filming a side-by-side claim"
+    ]
+  ],
+  "local-service-clip-campaign-missed-calls-capacity-india": [
+    [
+      "local-service-clips-form-vs-whatsapp-intake-india",
+      "choose what to ask before qualifying a new enquiry"
+    ],
+    [
+      "before-after-clip-two-service-packages-reshoot-india",
+      "decide whether a service demonstration needs a reshoot"
+    ]
+  ]
+};
+for(const [slug,links] of Object.entries(dec10)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
