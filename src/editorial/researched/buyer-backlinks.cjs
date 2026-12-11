@@ -28,3 +28,63 @@ const dec8={
   ]
 };
 for(const [slug,links] of Object.entries(dec8)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
+
+const dec9={
+  "home-interiors-video-clips-showroom-enquiries-india": [
+    [
+      "modular-kitchen-clip-installed-material-showroom-match-india",
+      "check whether the installed finish matches the showroom sample"
+    ],
+    [
+      "home-interiors-warranty-clip-claim-owner-india",
+      "check who actually covers the warranty in the clip"
+    ]
+  ],
+  "local-service-clip-campaign-missed-calls-capacity-india": [
+    [
+      "ac-service-video-maintenance-vs-energy-savings-india",
+      "show what AC servicing includes without claiming bill savings"
+    ]
+  ],
+  "agency-client-clip-approval-pilot-india": [
+    [
+      "youtube-creator-shorts-paid-organic-settlement-india",
+      "separate organic payouts from paid promotion"
+    ],
+    [
+      "late-clipping-pilot-matched-review-window-india",
+      "compare clips at the same age before extending the pilot"
+    ]
+  ],
+  "clipping-campaign-case-study-evidence-template": [
+    [
+      "meta-ad-library-clip-agency-proof-check-india",
+      "check what a public ad actually proves about agency work"
+    ]
+  ],
+  "sponsored-podcast-pilot-vs-season-india": [
+    [
+      "youtube-podcast-sponsor-category-exclusivity-india",
+      "decide which sponsor exclusivity the show can control"
+    ]
+  ],
+  "influencer-sponsored-content-clipping-india": [
+    [
+      "sponsored-youtube-shorts-organic-clickable-link-india",
+      "verify a sponsored Short can deliver the promised organic link"
+    ]
+  ],
+  "clipping-campaigns-d2c-brands-creator-content": [
+    [
+      "d2c-price-led-clip-checkout-total-india",
+      "check what buyers will pay before filming a price-led clip"
+    ]
+  ],
+  "d2c-product-pack-change-clip-claims-india": [
+    [
+      "d2c-refill-packaging-weight-clip-claims-india",
+      "show what a refill claim measures and what it does not"
+    ]
+  ]
+};
+for(const [slug,links] of Object.entries(dec9)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
