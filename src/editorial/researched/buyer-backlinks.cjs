@@ -338,3 +338,67 @@ const dec13={
   ]
 };
 for(const [slug,links] of Object.entries(dec13)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
+
+const dec14={
+  "bathroom-fixture-compatibility-demonstration-clips-india": [
+    [
+      "wardrobe-drawer-access-clip-mockup-india",
+      "Will the Wardrobe Drawer Open? Film the Mock-Up First"
+    ]
+  ],
+  "modular-kitchen-clip-installed-material-showroom-match-india": [
+    [
+      "paid-home-interiors-site-survey-clip-deliverable-india",
+      "Sell the Site Survey, Not a “Final Quote” You Cannot Give"
+    ]
+  ],
+  "youtube-creator-shorts-paid-organic-settlement-india": [
+    [
+      "youtube-agency-clip-frequency-overlap-media-budget-india",
+      "Are Your YouTube Clips Reaching New Buyers or the Same Ones?"
+    ]
+  ],
+  "native-language-claim-qa-for-clipping-campaign-india": [
+    [
+      "youtube-shorts-language-tracks-vs-local-versions-agency-india",
+      "One YouTube Short With Two Audio Tracks, or Two Local Cuts?"
+    ]
+  ],
+  "podcast-sponsor-clip-delivery-enquiry-report": [
+    [
+      "youtube-tv-podcast-sponsor-couch-distance-test-india",
+      "YouTube TV Podcast Sponsors: A Couch-Distance Test"
+    ]
+  ],
+  "sponsored-podcast-pilot-vs-season-india": [
+    [
+      "apple-podcast-transcript-sponsor-placement-test-india",
+      "Apple Podcast Transcripts: Verify the Sponsor Read"
+    ]
+  ],
+  "d2c-price-led-clip-checkout-total-india": [
+    [
+      "d2c-fit-education-vs-lookbook-clip-exchange-test-india",
+      "Apparel Clips in India: Fit Guide or Lookbook?"
+    ]
+  ],
+  "d2c-product-clip-volume-stock-availability": [
+    [
+      "d2c-paid-preorder-vs-waitlist-clip-dispatch-test-india",
+      "Indian D2C Launch Clips: Paid Preorder or Waitlist?"
+    ]
+  ],
+  "local-service-clip-walk-in-vs-pickup-counter-india": [
+    [
+      "device-repair-diagnosis-vs-approved-work-clips-india",
+      "Repair Clips: Sell a Diagnosis or a Finished Repair?"
+    ]
+  ],
+  "local-service-clip-attended-appointments-rebooking-india": [
+    [
+      "apartment-cleaning-repeat-plan-vs-single-visit-clips-india",
+      "Cleaning Clips: Sell One Visit or a Repeat Plan?"
+    ]
+  ]
+};
+for(const [slug,links] of Object.entries(dec14)) module.exports[slug]=[...(module.exports[slug]||[]),...links];

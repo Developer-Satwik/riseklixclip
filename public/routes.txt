@@ -183,6 +183,16 @@ blog/youtube-studio-podcast-clip-feed-release-test-india.html
 blog/spotify-podcast-discovery-sponsor-renewal-test-india.html
 blog/instagram-trial-reels-client-release-gate-india.html
 blog/youtube-synthetic-spokesperson-client-release-test-india.html
+blog/wardrobe-drawer-access-clip-mockup-india.html
+blog/paid-home-interiors-site-survey-clip-deliverable-india.html
+blog/youtube-agency-clip-frequency-overlap-media-budget-india.html
+blog/youtube-shorts-language-tracks-vs-local-versions-agency-india.html
+blog/youtube-tv-podcast-sponsor-couch-distance-test-india.html
+blog/apple-podcast-transcript-sponsor-placement-test-india.html
+blog/d2c-fit-education-vs-lookbook-clip-exchange-test-india.html
+blog/d2c-paid-preorder-vs-waitlist-clip-dispatch-test-india.html
+blog/device-repair-diagnosis-vs-approved-work-clips-india.html
+blog/apartment-cleaning-repeat-plan-vs-single-visit-clips-india.html
 compare/video-clipping-vs-video-editing-vs-ugc-india.html
 compare/instagram-reels-vs-youtube-shorts-clipping-india.html
 compare/creator-owned-vs-participant-accounts-clipping.html
