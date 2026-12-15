@@ -210,3 +210,67 @@ const dec11={
   ]
 };
 for(const [slug,links] of Object.entries(dec11)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
+
+const dec12={
+  "ac-service-video-maintenance-vs-energy-savings-india": [
+    [
+      "ceiling-fan-energy-comparison-clip-brief-india",
+      "Before You Fund a Ceiling Fan Savings Clip, Match These Two Specs"
+    ]
+  ],
+  "modular-kitchen-clip-installed-material-showroom-match-india": [
+    [
+      "cabinetry-panel-recycled-content-clip-proof-india",
+      "Can Your Kitchen Clip Claim Recycled Content? Prove the Panel First"
+    ]
+  ],
+  "customer-testimonial-clips-proof-without-private-details-india": [
+    [
+      "coaching-result-testimonial-vs-teacher-demo-clips-india",
+      "Coaching Ads: Buy a Result Testimonial or a Teacher Demo?"
+    ]
+  ],
+  "local-service-clip-campaign-missed-calls-capacity-india": [
+    [
+      "local-service-clip-attended-appointments-rebooking-india",
+      "Bookings From Clips but Few Visits? Test Rebooking First"
+    ]
+  ],
+  "clipping-for-webinars-india": [
+    [
+      "linkedin-expert-clip-sponsorship-vs-brand-ad-india",
+      "Sponsor the Expert’s LinkedIn Video or Run a Brand Ad?"
+    ]
+  ],
+  "agency-client-clip-approval-pilot-india": [
+    [
+      "youtube-private-review-embargo-clip-agency-india",
+      "Private or Unlisted? Review YouTube Clips Before Launch"
+    ]
+  ],
+  "live-show-sponsor-clip-editorial-boundaries-india": [
+    [
+      "youtube-vertical-live-sponsor-layout-rehearsal-india",
+      "YouTube Vertical Live: Sponsor Layout Rehearsal"
+    ]
+  ],
+  "youtube-music-podcast-sponsorship-vs-shorts-india": [
+    [
+      "spotify-podcast-video-replacement-sponsor-check-india",
+      "Spotify Podcast Video Replacement: Sponsor Check"
+    ]
+  ],
+  "clipping-for-d2c-brands-india": [
+    [
+      "d2c-power-bank-model-registration-clip-india",
+      "Power Bank Product Clips: Keep the BIS Claim Model-Specific"
+    ]
+  ],
+  "d2c-clip-coupon-orders-after-returns-india": [
+    [
+      "d2c-cod-clip-return-to-origin-release-test-india",
+      "D2C Cash-on-Delivery Clips: Check RTO Before Scaling"
+    ]
+  ]
+};
+for(const [slug,links] of Object.entries(dec12)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
