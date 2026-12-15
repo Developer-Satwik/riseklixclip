@@ -274,3 +274,67 @@ const dec12={
   ]
 };
 for(const [slug,links] of Object.entries(dec12)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
+
+const dec13={
+  "local-service-clip-attended-appointments-rebooking-india": [
+    [
+      "local-service-clip-walk-in-vs-pickup-counter-india",
+      "Local Repair Clips: Walk In or Book a Pickup?"
+    ]
+  ],
+  "customer-testimonial-clips-proof-without-private-details-india": [
+    [
+      "local-service-review-qr-vs-proof-clips-india",
+      "Fix the Review Route or Buy More Local Service Clips?"
+    ]
+  ],
+  "d2c-price-led-clip-checkout-total-india": [
+    [
+      "d2c-creator-code-automatic-sale-combination-clip-india",
+      "Does Your Creator Code Stack With the Sale?"
+    ]
+  ],
+  "fashion-product-demo-clipping-size-fit-india": [
+    [
+      "apparel-size-label-revision-editable-clip-india",
+      "Should You Recut a Clip When the Size Label Changes?"
+    ]
+  ],
+  "home-interiors-video-clips-showroom-enquiries-india": [
+    [
+      "tile-adhesive-specification-showroom-clip-india",
+      "Will Your Tile Reel Lead to the Right Adhesive Quote?"
+    ]
+  ],
+  "modular-kitchen-clip-installed-material-showroom-match-india": [
+    [
+      "paint-shade-sample-consultation-clip-india",
+      "Should Your Paint Reel Show a Shade or Book a Sample?"
+    ]
+  ],
+  "youtube-music-podcast-sponsorship-vs-shorts-india": [
+    [
+      "youtube-studio-podcast-clip-feed-release-test-india",
+      "YouTube Studio Podcast Clips: Protect the Full-Episode Feed"
+    ]
+  ],
+  "podcast-sponsor-clip-delivery-enquiry-report": [
+    [
+      "spotify-podcast-discovery-sponsor-renewal-test-india",
+      "Spotify Podcast Discovery: A Sponsor Renewal Test"
+    ]
+  ],
+  "agency-client-clip-approval-pilot-india": [
+    [
+      "instagram-trial-reels-client-release-gate-india",
+      "Instagram Trial Reels: An Agency’s Client Release Gate"
+    ]
+  ],
+  "native-language-claim-qa-for-clipping-campaign-india": [
+    [
+      "youtube-synthetic-spokesperson-client-release-test-india",
+      "Should Your Agency Buy an AI Spokesperson Clip?"
+    ]
+  ]
+};
+for(const [slug,links] of Object.entries(dec13)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
