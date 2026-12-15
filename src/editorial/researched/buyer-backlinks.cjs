@@ -402,3 +402,67 @@ const dec14={
   ]
 };
 for(const [slug,links] of Object.entries(dec14)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
+
+const dec15={
+  "spotify-podcast-video-replacement-sponsor-check-india": [
+    [
+      "spotify-sponsorship-category-route-check-india",
+      "Spotify Sponsor Clips: Category or Audience Gate?"
+    ]
+  ],
+  "agency-client-clip-approval-pilot-india": [
+    [
+      "youtube-collab-host-vs-independent-clip-rights-india",
+      "YouTube Collab or Separate Clip Uploads?"
+    ]
+  ],
+  "independent-clip-correction-window-agency-india": [
+    [
+      "youtube-sponsor-clip-trim-vs-new-url-india",
+      "Correct a Sponsored Clip Without Breaking the Link?"
+    ]
+  ],
+  "modular-kitchen-clip-installed-material-showroom-match-india": [
+    [
+      "marine-plywood-lot-proof-showroom-clips-india",
+      "Marine Plywood Clips: Match the Delivered Grade"
+    ]
+  ],
+  "bathroom-fixture-compatibility-demonstration-clips-india": [
+    [
+      "interiors-lighting-scene-camera-exposure-demo-india",
+      "Lighting Clips: Show the Scene, Not a Camera Trick"
+    ]
+  ],
+  "d2c-product-clip-volume-stock-availability": [
+    [
+      "d2c-store-pickup-ready-sla-clip-india",
+      "Pickup Today or Later? Test the Promise in Your Clip"
+    ]
+  ],
+  "d2c-price-led-clip-checkout-total-india": [
+    [
+      "d2c-free-gift-clip-reversal-test-india",
+      "Free Gift Clips: What Happens If the Basket Changes?"
+    ]
+  ],
+  "local-service-clip-campaign-missed-calls-capacity-india": [
+    [
+      "service-clips-holiday-hours-booking-cap-india",
+      "Holiday Service Clips: Bookable Slots or Enquiries?"
+    ]
+  ],
+  "local-service-clip-attended-appointments-rebooking-india": [
+    [
+      "service-no-access-visit-charge-clip-brief-india",
+      "Service Visit Clips: What If Access Is Denied?"
+    ]
+  ],
+  "youtube-creator-shorts-paid-organic-settlement-india": [
+    [
+      "youtube-clip-views-definition-cutover-contract-india",
+      "Clip View Rules When YouTube Changes the Count"
+    ]
+  ]
+};
+for(const [slug,links] of Object.entries(dec15)) module.exports[slug]=[...(module.exports[slug]||[]),...links];

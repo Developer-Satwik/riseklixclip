@@ -112,6 +112,8 @@ platforms/youtube-reused-content-rules-indian-clippers.html
 guides/utm-tracking-clipping-campaigns-india.html
 guides/accessible-captions-short-form-clips-india.html
 blog/clipping-campaign-case-study-evidence-template.html
+blog/service-no-access-visit-charge-clip-brief-india.html
+blog/youtube-clip-views-definition-cutover-contract-india.html
 blog/home-interiors-video-clips-showroom-enquiries-india.html
 blog/agency-client-clip-approval-pilot-india.html
 blog/sponsored-podcast-pilot-vs-season-india.html
@@ -193,6 +195,14 @@ blog/d2c-fit-education-vs-lookbook-clip-exchange-test-india.html
 blog/d2c-paid-preorder-vs-waitlist-clip-dispatch-test-india.html
 blog/device-repair-diagnosis-vs-approved-work-clips-india.html
 blog/apartment-cleaning-repeat-plan-vs-single-visit-clips-india.html
+blog/spotify-sponsorship-category-route-check-india.html
+blog/youtube-collab-host-vs-independent-clip-rights-india.html
+blog/youtube-sponsor-clip-trim-vs-new-url-india.html
+blog/marine-plywood-lot-proof-showroom-clips-india.html
+blog/interiors-lighting-scene-camera-exposure-demo-india.html
+blog/d2c-store-pickup-ready-sla-clip-india.html
+blog/d2c-free-gift-clip-reversal-test-india.html
+blog/service-clips-holiday-hours-booking-cap-india.html
 compare/video-clipping-vs-video-editing-vs-ugc-india.html
 compare/instagram-reels-vs-youtube-shorts-clipping-india.html
 compare/creator-owned-vs-participant-accounts-clipping.html
