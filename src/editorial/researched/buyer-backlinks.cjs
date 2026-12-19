@@ -466,3 +466,199 @@ const dec15={
   ]
 };
 for(const [slug,links] of Object.entries(dec15)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
+
+const dec16={
+  "home-interiors-video-clips-showroom-enquiries-india": [
+    [
+      "showroom-walk-in-or-booked-design-slot-clips-india",
+      "compare walk-in and booked design enquiries"
+    ],
+    [
+      "local-language-clip-enquiry-handoff-test-india",
+      "match the clip language to the enquiry handoff"
+    ],
+    [
+      "showroom-clip-google-profile-export-rights-india",
+      "check a separate showroom export for Google"
+    ]
+  ],
+  "sponsored-podcast-pilot-vs-season-india": [
+    [
+      "podcast-sponsor-disclosure-per-clip-export-india",
+      "review disclosure on every sponsored export"
+    ],
+    [
+      "podcast-sponsor-india-views-missing-geography-report",
+      "keep unallocated geography out of sponsor claims"
+    ],
+    [
+      "podcast-sponsored-clips-thumbnail-ctr-reconciliation-india",
+      "separate thumbnail performance from sponsored distribution"
+    ]
+  ],
+  "agency-client-clip-approval-pilot-india": [
+    [
+      "youtube-content-id-authorized-clip-release-india",
+      "verify authorized clips can stay available"
+    ],
+    [
+      "youtube-sponsor-supplied-ad-vs-host-read-india",
+      "distinguish a sponsor-supplied ad from a host read"
+    ]
+  ],
+  "clipping-campaigns-d2c-brands-creator-content": [
+    [
+      "d2c-split-shipment-clip-offer-test-india",
+      "test the promise when the order ships separately"
+    ],
+    [
+      "d2c-buy-x-get-y-reward-stock-gate-india",
+      "reserve promotional stock before distributing clips"
+    ]
+  ]
+};
+for(const [slug,links] of Object.entries(dec16)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
+
+const dec17={
+  'home-interiors-video-clips-showroom-enquiries-india':[
+    ['modular-kitchen-chimney-installation-scope-clips-india','Decide which chimney installation costs belong in the offer'],
+    ['smart-lock-showroom-door-fit-clip-test-india','Check door fit before sending viewers to a showroom'],
+    ['home-interiors-floor-plan-upload-clip-intake-test-india','Ask for the right floor plan at the right time']
+  ],
+  'youtube-podcast-sponsor-category-exclusivity-india':[['youtube-podcast-sponsor-release-clock-india','Define the sponsor release clock']],
+  'podcast-sponsor-india-views-missing-geography-report':[['youtube-podcast-sponsor-audience-estimate-group-india','Report the audience estimate without adding overlapping audiences']],
+  'podcast-sponsor-disclosure-per-clip-export-india':[['instagram-podcast-sponsor-reel-paid-audio-clearance-india','Clear audio for paid Reel placements separately']],
+  'd2c-starter-kit-vs-multipack-clip-destination-india':[['d2c-unit-price-multipack-clip-check-india','Check the quantity behind a multipack price comparison']],
+  'influencer-sponsored-content-clipping-india':[
+    ['d2c-first-order-discount-identity-test-india','Test who actually qualifies for a first-order code'],
+    ['d2c-size-exchange-return-clip-claim-india','Test whether the store can fulfil its size exchange promise']
+  ],
+  'clipping-campaign-pricing-budget-india':[['agency-clip-campaign-late-claim-change-reserve-india','Budget for a late claim change without pausing unaffected work']]
+};
+for(const [slug,links] of Object.entries(dec17)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
+
+const dec18={
+  "marine-plywood-lot-proof-showroom-clips-india": [
+    [
+      "plywood-emissions-class-showroom-clip-claim-india",
+      "Plywood Emissions Classes: What Does the Grade Prove?"
+    ]
+  ],
+  "paid-home-interiors-site-survey-clip-deliverable-india": [
+    [
+      "free-interior-design-consultation-clip-output-india",
+      "What Comes With a Free Interior Design Consultation?"
+    ]
+  ],
+  "home-interiors-video-clips-showroom-enquiries-india": [
+    [
+      "interiors-booking-deposit-vs-project-advance-clips-india",
+      "Booking Deposit or Project Advance?"
+    ]
+  ],
+  "youtube-tv-podcast-sponsor-couch-distance-test-india": [
+    [
+      "youtube-podcast-sponsor-embedded-player-acceptance-india",
+      "Does the Sponsor Clip Play on Its Landing Page?"
+    ]
+  ],
+  "youtube-studio-podcast-clip-feed-release-test-india": [
+    [
+      "youtube-podcast-sponsor-chapter-context-acceptance-india",
+      "Podcast Sponsor Chapters or Standalone Clips?"
+    ]
+  ],
+  "youtube-shorts-clipping-for-podcasts": [
+    [
+      "youtube-podcast-sponsor-comment-route-resilience-india",
+      "Will the Sponsor’s Pinned Comment Still Work?"
+    ]
+  ],
+  "d2c-price-led-clip-checkout-total-india": [
+    [
+      "d2c-free-shipping-threshold-discount-clips-india",
+      "Does Your Free Shipping Promise Survive a Creator Discount?"
+    ]
+  ],
+  "d2c-product-pack-change-clip-claims-india": [
+    [
+      "d2c-warranty-claim-route-clip-check-india",
+      "Where Does a Buyer Actually Make a Warranty Claim?"
+    ]
+  ],
+  "agency-client-clip-approval-pilot-india": [
+    [
+      "agency-youtube-channel-access-clipping-pilot-india",
+      "What YouTube Channel Access Does a Clipping Agency Need?"
+    ]
+  ],
+  "youtube-sponsor-clip-trim-vs-new-url-india": [
+    [
+      "agency-youtube-claimed-clip-master-recovery-test-india",
+      "Can the Agency Recover a Claimed Clip’s Master?"
+    ]
+  ]
+};
+for(const [slug,links] of Object.entries(dec18)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
+
+const dec19={
+  "home-interiors-video-clips-showroom-enquiries-india": [
+    [
+      "interior-clip-price-per-square-foot-scope-india",
+      "What Does a Per-Square-Foot Interior Clip Price Include?"
+    ]
+  ],
+  "paid-home-interiors-site-survey-clip-deliverable-india": [
+    [
+      "interiors-ready-site-vs-installation-clip-promise-india",
+      "Does an Interior Installation Clip Promise to Make the Site Ready?"
+    ]
+  ],
+  "modular-kitchen-clip-installed-material-showroom-match-india": [
+    [
+      "interiors-post-fit-cleanup-handover-clip-india",
+      "Does the Final Interior Clip Show the Handover You Actually Sell?"
+    ]
+  ],
+  "youtube-podcast-sponsor-category-exclusivity-india": [
+    [
+      "youtube-podcast-sponsor-midroll-separation-india",
+      "Can a podcast sponsor buy space away from a YouTube mid-roll?"
+    ]
+  ],
+  "youtube-studio-podcast-clip-feed-release-test-india": [
+    [
+      "youtube-podcast-sponsor-channel-home-trailer-test-india",
+      "Should a podcast sponsor pay to appear in the channel trailer?"
+    ]
+  ],
+  "youtube-shorts-clipping-for-podcasts": [
+    [
+      "youtube-podcast-sponsor-end-screen-route-test-india",
+      "Can a podcast sponsor rely on a YouTube end screen?"
+    ]
+  ],
+  "d2c-product-clip-volume-stock-availability": [
+    [
+      "d2c-local-delivery-checkout-eligibility-clips-india",
+      "Will Local Delivery Show Up for the Buyer in Your Clip?"
+    ]
+  ],
+  "d2c-price-led-clip-checkout-total-india": [
+    [
+      "d2c-bundle-partial-return-refund-clip-india",
+      "Can Shoppers Return Just One Item From Your Bundle?"
+    ]
+  ],
+  "agency-client-clip-approval-pilot-india": [
+    [
+      "agency-client-owned-clip-library-handover-test-india",
+      "Can Your Client Keep the Clip Library After the Agency Leaves?"
+    ],
+    [
+      "agency-short-video-meaning-bearing-caption-acceptance-india",
+      "The Captions Are On. Can Buyers Still Understand the Clip?"
+    ]
+  ]
+};
+for(const [slug,links] of Object.entries(dec19)) module.exports[slug]=[...(module.exports[slug]||[]),...links];
